@@ -9,7 +9,7 @@
 - [`!team`: Join one of the teams available on your server.](team)
 - [`!points`: Find out how many points you currently have.](points)
 - [`!block`: Block other users from joining your games.](block)
-- [`!unblock`: Unblock previously blocked users.](unblock(
+- [`!unblock`: Unblock previously blocked users.](unblock)
 
 ## 🎟️ Commands for Event Runners
 
