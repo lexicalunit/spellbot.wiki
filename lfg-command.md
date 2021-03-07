@@ -1,6 +1,6 @@
 # `!lfg` - Looking For Game
 
-This is the main command for SpellBot. When run it will either create a new pending game or put you into an available pending game. Once a pending game is full, SpellBot will start the game. Once started the players will be given a brand new [SpellTable](https://www.spelltable.com/) link to join.
+This is the main command for SpellBot. When run it will either create a new pending game or put you into an available pending game. Once a pending game is full, SpellBot will start the game. Once started the players will be given a brand new [SpellTable](https://www.spelltable.com/) link to join. If you are having trouble using this command, please read [troubleshooting page](Home#troubleshooting).
 
 <img width="586" alt="lfg" src="https://user-images.githubusercontent.com/1903876/110232714-42929000-7ed4-11eb-8792-cc56b6db7bc9.png">
 
