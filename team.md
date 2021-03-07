@@ -1,0 +1,1 @@
+# `!team` - Pick Your Team
