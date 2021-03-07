@@ -14,6 +14,8 @@ Once all players have joined a pending game, SpellBot will start the game, and t
 
 On some servers you may also get a Discord voice channel invite that you can use to speak with your opponents. See the [`!spellbot voice` command](spellbot-voice-command) for more details.
 
+You will also notice a SpellBot Reference identifier a the bottom of the game post. You can use this identifier to refer to this game, for example when using the [`!report` command](report-command).
+
 ## Options
 
 There are many options you can use with this command to tailor your experience.
