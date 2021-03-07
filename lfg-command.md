@@ -6,6 +6,8 @@ This is the main command for SpellBot. When run it will either create a new pend
 
 Anyone who sees this pending game post will be able to join your game by reacting with a 🖐️ emoji. Or they can just run `!lfg` themselves and have SpellBot automatically put them into an available game.
 
+SpellBot will only look for available games within the channel and server where you run the command. A common way to organize a Discord server is to create multiple rooms for different gaming experiences. For example you could have a channel for #casual games and a different one for #competitive games. Users who were looking to play a casual game would run their `!lfg` command in the #casual channel, and thus would never be paired up against competitive players.
+
 ## Options
 
 There are many options you can use with this command to tailor your experience.
@@ -40,18 +42,18 @@ One very common use for tags is picking your [Magic: The Gathering format](https
 
 ### Game Note
 
-A game note is just that, a note that you can add when you create a game. This will only be used if your `!lfg` command results in a new game post being created. If the `!lfg` command just puts you into an existing game, your note will be ignored entirely.
+A game note is just that, a note that you can add when you create a game. This will only be used if your `!lfg` command results in a new game post being created. If the `!lfg` command just puts you into an existing game, your note will be ignored entirely. To include a note just type it at the end of your `!lfg` command.
 
 Unlike tags, notes provide absolutely no enforcement. Users will be able to see your note in the game post that SpellBot makes. This will help them know if they want to join your game or not.
 
 <img width="636" alt="lfg-note" src="https://user-images.githubusercontent.com/1903876/110233629-f9453f00-7ed9-11eb-81ee-ecd2f0633588.png">
 
-
-
-
 ### Power Level
 
 ### Blocked Users
 
+### Game Expiration
+
+### Queue Time
 
 
