@@ -1,3 +1,5 @@
+Just looking to play some games of Magic? These commands are for you!
+
 - [`!lfg`: Find or start up a game of Magic: The Gathering!](lfg-command)
 - [`!leave`: Leave any games that you've signed up for.](leave-command)
 - [`!power`: Set your current power level.](power-command)
