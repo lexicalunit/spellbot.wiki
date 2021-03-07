@@ -24,7 +24,7 @@ On some servers SpellTable links are set to private, meaning they're not shown i
 
 ![link-settings](https://user-images.githubusercontent.com/1903876/110249095-3ab10b00-7f29-11eb-938f-2547049f396a.png)
 
-**If SpellBot does not seem to react to your commands at all,** you may have been banned by an administrator. Check your server and your channel permissions to ensure that SpellBot has the ability to read messages. Also check that the [active channels](spellbot-channels-command) for SpellBot is set to `All` or includes the channel you are trying to use.
+**If SpellBot does not seem to react to your commands at all,** check your server and your channel permissions to ensure that SpellBot has the ability to read messages. Also check that the [active channels](spellbot-channels-command) for SpellBot is set to `All` or includes the channel you are trying to use. If your permissions look good and your active channels are configured correctly, you may have been banned by an administrator.
 
 ## Options
 
