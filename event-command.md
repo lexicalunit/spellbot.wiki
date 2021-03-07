@@ -7,7 +7,7 @@
 
 This command will help you create online events for your players. If you want, you can run this command from a channel that only event runners have access to.
 
-Event are created from a list of player pairings such as from a pairings sheet. A pairings sheet is usually a csv (comma separated values) file stored on your computer. For example:
+Events are created from a list of player pairings such as from a pairings sheet. A pairings sheet is usually a csv (comma separated values) file stored on your computer. For example:
 
 ```csv
 player1discord, player2discord
