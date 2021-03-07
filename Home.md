@@ -13,17 +13,16 @@
 
 ## 🎟️ Commands for Event Runners
 
-- `!game`: Directly create games for the mentioned users.
-- `!event`: Create a bunch of games all at once based on some uploaded data.
-- `!begin`: Start an event that you previously created with `!event`.
-- `!export`: Export historical game data for your server.
+- [`!game`: Directly create games for the mentioned users.](game)
+- [`!event`: Create a bunch of games all at once based on some uploaded data.](event)
+- [`!begin`: Start an event that you previously created with `!event`.](begin)
+- [`!export`: Export historical game data for your server.](export)
 
 ## 👑 Commands for Admins
 
 These commands will help you configure SpellBot for your server.
 
-- `!spellbot`: This command allows admins to configure SpellBot for their
-               server. It supports the following subcommands:
+- `[!spellbot`: This command allows admins to configure SpellBot for their server. It supports the following subcommands](spellbot):
   - `config`: Just show the current configuration for this server.
   - `channels`: Set the channels SpellBot is allowed to operate within.
   - `prefix`: Set the command prefix for SpellBot in text channels.
