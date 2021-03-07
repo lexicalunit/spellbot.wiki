@@ -21,7 +21,7 @@ Finally you can optionally add a message from the admin to the players. At the e
 
 ![game-msg-cmd](https://user-images.githubusercontent.com/1903876/110254488-36deb200-7f44-11eb-85c0-97c2f4b020bd.png)
 
-The users will then see a Direct Message from SpellBot that looks like this:
+The players will then see a Direct Message from SpellBot that looks like this:
 
 ![game-msg-dm](https://user-images.githubusercontent.com/1903876/110254486-36461b80-7f44-11eb-919a-fe1750c887ed.png)
 
