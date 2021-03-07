@@ -35,7 +35,7 @@ Then hit the `Upload` button. Don't worry, the event won't start immediately. Yo
 
 ![event-ready](https://user-images.githubusercontent.com/1903876/110255547-309f0480-7f49-11eb-9777-cc2f14bcade4.png)
 
-You'll noticed that each event has an identifier just like games do. In my example we created event `238`. You'll need this identifier to start the event. The message SpellBot sends you will tell you exactly how to start the event. In this example I just need to run `!begin 238`. Let's do that now.
+You'll notice that each event has an identifier just like games do. In my example we created event `238`. You'll need this identifier to start the event. The message SpellBot sends you will tell you exactly how to start the event. In this example I just need to run `!begin 238`. Let's do that now.
 
 ![event-begin](https://user-images.githubusercontent.com/1903876/110255650-a7d49880-7f49-11eb-8a35-2c725f8a1f29.png)
 
