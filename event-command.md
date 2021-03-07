@@ -1,6 +1,13 @@
 # `!event` - Create an Event
 
-An event can be created from a list of player pairings such as from a pairings sheet that. A pairings sheet is usually a csv (comma separated values) file stored on your computer. For example:
+> **Note:** This command can only be used by:
+> - Server owners
+> - Or users with administrative permissions on the server
+> - Or users with the role `SpellBot Admin` (capitalization matters)
+
+This command will help you create online events for your players. If you want, you can run this command from a channel that only event runners have access to.
+
+Event are created from a list of player pairings such as from a pairings sheet. A pairings sheet is usually a csv (comma separated values) file stored on your computer. For example:
 
 ```csv
 player1discord, player2discord
