@@ -32,6 +32,12 @@ The default game size is four. Think of game size as the number of chairs at the
 
 ### Tags
 
+Tags start with a `~` (tilde) character. You can include up to 5 tags in your `!lfg` command. Tags are powerful and flexible. A tag can be anything you want up to 50 characters long. When you use a tag for your game, you a saying that you only want to play with others who are also looking for a similar game. For example, you could use the tag `~casual` if you were looking for a casual game. If you use a `~casual` tag, then **only other players who also use the `~casual` tag in their `!lfg` command will be put into a game with you.**
+
+One very common use for tags is picking your Magic: The Gathering Format. SpellBot automatically knows, for example, that `~modern` games are two player games.
+
+<img width="663" alt="lfg-modern" src="https://user-images.githubusercontent.com/1903876/110233402-ad45ca80-7ed8-11eb-895c-060cc0a75978.png">
+
 ### Game Note
 
 ### Power Level
