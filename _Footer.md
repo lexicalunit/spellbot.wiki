@@ -1,1 +1,1 @@
-Like using SpellBot, consider [supporting me on Patreon](https://www.patreon.com/lexicalunit).
+Like using SpellBot? Consider [supporting me on Patreon](https://www.patreon.com/lexicalunit).
