@@ -8,6 +8,13 @@ Anyone who sees this pending game post will be able to join your game by reactin
 
 SpellBot will only look for available games within the channel and server where you run the command. A common way to organize a Discord server is to create multiple rooms for different gaming experiences. For example you could have a channel for #casual games and a different one for #competitive games. Users who were looking to play a casual game would run their `!lfg` command in the #casual channel, and thus would never be paired up against competitive players.
 
+Once all players have joined a pending game, SpellBot will start the game, and the game post will be updated. Players will no longer be able to join this game.
+
+![game-started](https://user-images.githubusercontent.com/1903876/110248690-3edc2900-7f27-11eb-9785-136c2a752d2d.png)
+
+On some servers you may also get a Discord voice channel invite that you can use to speak with your opponents. See the [`!spellbot voice`](spellbot-voice-command) for more details.
+
+
 ## Options
 
 There are many options you can use with this command to tailor your experience.
