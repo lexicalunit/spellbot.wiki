@@ -2,27 +2,27 @@
 
 ## ✋ Commands for Players
 
-- [`!lfg`: Find or start up a game of Magic: The Gathering!](lfg)
-- [`!leave`: Leave any games that you've signed up for.](leave)
-- [`!power`: Set your current power level.](power)
-- [`!report`: Report the results of the game you just played.](report)
-- [`!team`: Join one of the teams available on your server.](team)
-- [`!points`: Find out how many points you currently have.](points)
-- [`!block`: Block other users from joining your games.](block)
-- [`!unblock`: Unblock previously blocked users.](unblock)
+- [`!lfg`: Find or start up a game of Magic: The Gathering!](lfg-command)
+- [`!leave`: Leave any games that you've signed up for.](leave-command)
+- [`!power`: Set your current power level.](power-command)
+- [`!report`: Report the results of the game you just played.](report-command)
+- [`!team`: Join one of the teams available on your server.](team-command)
+- [`!points`: Find out how many points you currently have.](points-command)
+- [`!block`: Block other users from joining your games.](block-command)
+- [`!unblock`: Unblock previously blocked users.](unblock-command)
 
 ## 🎟️ Commands for Event Runners
 
-- [`!game`: Directly create games for the mentioned users.](game)
-- [`!event`: Create a bunch of games all at once based on some uploaded data.](event)
-- [`!begin`: Start an event that you previously created with `!event`.](begin)
-- [`!export`: Export historical game data for your server.](export)
+- [`!game`: Directly create games for the mentioned users.](game-command)
+- [`!event`: Create a bunch of games all at once based on some uploaded data.](event-command)
+- [`!begin`: Start an event that you previously created with `!event`.](begin-command)
+- [`!export`: Export historical game data for your server.](export-command)
 
 ## 👑 Commands for Admins
 
 These commands will help you configure SpellBot for your server.
 
-- [`!spellbot`: This command allows admins to configure SpellBot for their server. It supports the following subcommands](spellbot):
+- [`!spellbot`: This command allows admins to configure SpellBot for their server. It supports the following subcommands](spellbot-command):
   - `config`: Just show the current configuration for this server.
   - `channels`: Set the channels SpellBot is allowed to operate within.
   - `prefix`: Set the command prefix for SpellBot in text channels.
