@@ -1,0 +1,1 @@
+# `!spellbot channels` - Configure Active Channels
