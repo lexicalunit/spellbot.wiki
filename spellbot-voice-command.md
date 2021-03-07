@@ -1,0 +1,1 @@
+# `!spellbot voice` - Configure Voice Invites
