@@ -39,7 +39,7 @@ You'll notice that each event has an identifier just like games do. In my exampl
 
 ![event-begin](https://user-images.githubusercontent.com/1903876/110255650-a7d49880-7f49-11eb-8a35-2c725f8a1f29.png)
 
-SpellBot will go through each pairing and create the SpellTable games for those players. In this case there's just one pairing so only one game was created. Notice that the messages that SpellBot send here are very similar (actually they're exactly the same!) as the responses you'd get from using the [`!game` command](game-command). You'll see the game identifier, SpellTable link, spectator link, and a list of players who have been notified.
+SpellBot will go through each pairing and create the SpellTable games for those players. In this case there's just one pairing so only one game was created. Notice that the messages that SpellBot sends here are very similar (actually they're exactly the same!) as the responses you'd get from using the [`!game` command](game-command). You'll see the game identifier, SpellTable link, spectator link, and a list of players who have been notified.
 
 Your players will be notified by Direct Message and will see a post from SpellBot like this:
 
