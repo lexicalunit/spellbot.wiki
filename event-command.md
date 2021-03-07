@@ -21,7 +21,7 @@ The first line is the header line. In this example there's two columns. The colu
 
 Each row after that lists the players who should be paired against each other. The names here **must be their Discord usernames**. The players will need to be on your server to participate in the event. SpellBot will warn you if they are not.
 
-Now for example I am going to create an event with just one pairing in it. Not a very exciting event, I know! I've created a csv file called `example pairings.csv` on my desktop. To upload it to SpellBot I will drag and drop it into the window. You should see a dialog window like this:
+Now for example I am going to create an event with just one pairing in it. Not a very exciting event, I know! I've created a csv file called `example pairings.csv` on my desktop. To upload it to SpellBot I will drag and drop it into the Discord window. You should see a dialog window like this:
 
 ![upload](https://user-images.githubusercontent.com/1903876/110255360-1add0f80-7f48-11eb-9374-12e8cd33240c.png)
 
