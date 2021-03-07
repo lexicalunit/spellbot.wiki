@@ -14,7 +14,7 @@ You can easily join a game with your friends by including them in the command. J
 
 <img width="646" alt="lfg-mention" src="https://user-images.githubusercontent.com/1903876/110232919-b719fe80-7ed5-11eb-8c87-718b51f17a9a.png">
 
-### Looking for More
+### Looking for More Players
 
 Sometimes you want to bring attention to your pending game. Maybe you just need one more person to join. You can advertise your game by just running the `!lfg` command again.
 
