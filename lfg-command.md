@@ -40,6 +40,15 @@ One very common use for tags is picking your [Magic: The Gathering format](https
 
 ### Game Note
 
+A game note is just that, a note that you can add when you create a game. This will only be used if your `!lfg` command results in a new game post being created. If the `!lfg` command just puts you into an existing game, your note will be ignored entirely.
+
+Unlike tags, notes provide absolutely no enforcement. Users will be able to see your note in the game post that SpellBot makes. This will help them know if they want to join your game or not.
+
+<img width="636" alt="lfg-note" src="https://user-images.githubusercontent.com/1903876/110233629-f9453f00-7ed9-11eb-81ee-ecd2f0633588.png">
+
+
+
+
 ### Power Level
 
 ### Blocked Users
