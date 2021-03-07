@@ -1,5 +1,3 @@
-# Commands for Admins
-
 These commands will help you configure SpellBot for your server.
 
 - [`!spellbot`: This command allows admins to configure SpellBot for their server. It supports the following subcommands](spellbot-command):
