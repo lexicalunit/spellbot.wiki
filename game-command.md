@@ -7,7 +7,7 @@
 
 This command can be use by event runners to spin up ad-hoc games for users on their server. If you want, you can run this command from a channel that only event runners have access to.
 
-For example, let's say you wanted to create a two player game for the users `@lexicalagain` and `@lexicalunit-discord-2`. As an admin, `@lexicalunit` could run the following command.
+For example, let's say you wanted to create a two player game for the users `@lexicalagain` and `@lexicalunit-discord-2`. As an admin, such as `@lexicalunit`, could run the following command.
 
 ![game-command](https://user-images.githubusercontent.com/1903876/110254189-f3377880-7f42-11eb-91ac-2c0a911c9b00.png)
 
