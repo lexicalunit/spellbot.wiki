@@ -14,18 +14,6 @@ Once all players have joined a pending game, SpellBot will start the game, and t
 
 On some servers you may also get a Discord voice channel invite that you can use to speak with your opponents. See the [`!spellbot voice` command](spellbot-voice-command) for more details.
 
-## Troubleshooting
-
-On some servers SpellTable links are set to private, meaning they're not shown in the publicly viewable game posts in the channel where you run you `!lfg` commands. In this case, you should look for a Direct Message from SpellBot for such details. If you do not see a message, check that you can receive Direct Messages from SpellBot. In your Discord settings for `Privacy & Safety` check that you have `Allow direct message from server members` enabled. For more details on private links, see the [`!spellbot links` command](spellbot-links-command).
-
-![dm-settings](https://user-images.githubusercontent.com/1903876/110248949-6e3f6580-7f28-11eb-82d7-eb84d3f605e8.png)
-
-**If many or most of SpellBot's messages look empty to you,** you will need to enable Embeds to properly view SpellBot messages. To do this go to your Discord settings for `Text & Images` and ensure that `Show website preview info from links pasted into chat` is enabled.
-
-![link-settings](https://user-images.githubusercontent.com/1903876/110249095-3ab10b00-7f29-11eb-938f-2547049f396a.png)
-
-**If SpellBot does not seem to react to your commands at all,** check your server and your channel permissions to ensure that SpellBot has the ability to read messages. Also check that the [active channels](spellbot-channels-command) for SpellBot is set to `All` or includes the channel you are trying to use. If your permissions look good and your active channels are configured correctly, you may have been banned by an administrator.
-
 ## Options
 
 There are many options you can use with this command to tailor your experience.
