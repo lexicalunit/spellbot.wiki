@@ -1,1 +1,1 @@
-# !leave - Leave Game
+# `!leave` - Leave Game
