@@ -2,7 +2,7 @@
 
 You can easily **[invite SpellBot to your server](https://discordapp.com/api/oauth2/authorize?client_id=725510263251402832&permissions=93265&scope=bot)** by clicking the link.
 
-If you need help or have any issues with SpellBot please feel free to reach out to me [on Twitter @SpellBotIO](https://twitter.com/SpellBotIO), by [submitting issues or bug reports](https://github.com/lexicalunit/spellbot/issues), or finding me [on the SpellTable Discord server](https://discord.gg/zXzgqMN).
+If you need help or have any issues with SpellBot please feel free to reach out to me [on Twitter @SpellBotIO](https://twitter.com/SpellBotIO), by [submitting issues or bug reports](https://github.com/lexicalunit/spellbot/issues), or by finding me [on the SpellTable Discord server](https://discord.gg/zXzgqMN).
 
 # SpellBot Commands
 
