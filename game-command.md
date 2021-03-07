@@ -2,8 +2,8 @@
 
 > **Note:** This command can only be used by:
 > - Server owners
-> - Users with administrative permissions on the server
-> - Users with the role `SpellBot Admin` (capitalization matters)
+> - Or users with administrative permissions on the server
+> - Or users with the role `SpellBot Admin` (capitalization matters)
 
 This command can be use by event runners to spin up ad-hoc games for users on their server. If you want, you can run this command from a channel that only event runners have access to.
 
