@@ -11,12 +11,7 @@
 - [`!block`: Block other users from joining your games.](block-command)
 - [`!unblock`: Unblock previously blocked users.](unblock-command)
 
-## 🎟️ Commands for Event Runners
-
-- [`!game`: Directly create games for the mentioned users.](game-command)
-- [`!event`: Create a bunch of games all at once based on some uploaded data.](event-command)
-- [`!begin`: Start an event that you previously created with `!event`.](begin-command)
-- [`!export`: Export historical game data for your server.](export-command)
+- [🎟️ Commands for Event Runners](event-runners)
 
 ## 👑 Commands for Admins
 
