@@ -14,6 +14,11 @@ Once all players have joined a pending game, SpellBot will start the game, and t
 
 On some servers you may also get a Discord voice channel invite that you can use to speak with your opponents. See the [`!spellbot voice`](spellbot-voice-command) for more details.
 
+## Troubleshooting
+
+On some servers SpellTable links are set to private, meaning they're not show in the publicly viewable game posts in the channel where you run you `!lfg` commands. In this case, you should look for a Direct Message from SpellBot for such details. If you do not see a message, check that you can receive Direct Messages from SpellBot. In your Discord settings for `Privacy & Safety` check that you have `Allow direct message from server members` enabled.
+
+![dm-settings](https://user-images.githubusercontent.com/1903876/110248949-6e3f6580-7f28-11eb-82d7-eb84d3f605e8.png) 
 
 ## Options
 
