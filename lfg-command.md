@@ -12,7 +12,7 @@ Once all players have joined a pending game, SpellBot will start the game, and t
 
 ![game-started](https://user-images.githubusercontent.com/1903876/110248690-3edc2900-7f27-11eb-9785-136c2a752d2d.png)
 
-On some servers you may also get a Discord voice channel invite that you can use to speak with your opponents. See the [`!spellbot voice`](spellbot-voice-command) for more details.
+On some servers you may also get a Discord voice channel invite that you can use to speak with your opponents. See the [`!spellbot voice` command](spellbot-voice-command) for more details.
 
 ## Troubleshooting
 
