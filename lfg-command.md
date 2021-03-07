@@ -14,6 +14,14 @@ You can easily join a game with your friends by including them in the command. J
 
 <img width="646" alt="lfg-mention" src="https://user-images.githubusercontent.com/1903876/110232919-b719fe80-7ed5-11eb-8c87-718b51f17a9a.png">
 
+### Looking for More
+
+Sometimes you want to bring attention to your pending game. Maybe you just need one more person to join. You can advertise your game by just running the `!lfg` command again.
+
+<img width="461" alt="lfg-1-more" src="https://user-images.githubusercontent.com/1903876/110233153-04e33680-7ed7-11eb-866d-2a16ec9c623c.png">
+
+Anyone who sees this update will be able to jump to your pending game post and join it there.
+
 ### Game Size
 
 The default game size is four. Think of game size as the number of chairs at the table. Once all the chairs have been filled with players, SpellBot will start your game. No more players will be able to join your game once all the available chairs have been taken. Use `size:2` to create a two-player game, for example. Currently SpellBot supports four, three, and two player game sizes.
