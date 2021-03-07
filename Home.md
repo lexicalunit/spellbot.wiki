@@ -1,3 +1,7 @@
+[SpellBot](https://spellbot.io/) is the [Discord](https://discord.com/) bot that helps you find other players looking to play [Magic: The Gathering](https://magic.wizards.com/en) on [SpellTable](https://www.spelltable.com/). It can also be used by event runners to help organize online events on SpellTable. To get started, just invite the bot to your server and send the message `!spellbot help`.
+
+You can easily **[invite SpellBot to your server](https://discordapp.com/api/oauth2/authorize?client_id=725510263251402832&permissions=93265&scope=bot)** by clicking the link.
+
 # SpellBot Commands
 
 - [✋ Commands for Players](commands-for-players)
