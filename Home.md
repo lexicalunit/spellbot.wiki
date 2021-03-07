@@ -22,7 +22,7 @@
 
 These commands will help you configure SpellBot for your server.
 
-- `[!spellbot`: This command allows admins to configure SpellBot for their server. It supports the following subcommands](spellbot):
+- [`!spellbot`: This command allows admins to configure SpellBot for their server. It supports the following subcommands](spellbot):
   - `config`: Just show the current configuration for this server.
   - `channels`: Set the channels SpellBot is allowed to operate within.
   - `prefix`: Set the command prefix for SpellBot in text channels.
