@@ -50,10 +50,23 @@ Unlike tags, notes provide absolutely no enforcement. Users will be able to see 
 
 ### Power Level
 
+On some servers where the [`!power` command](power-command) is enabled, a user can set their power to a number from 1 to 10. SpellBot tries to put people into games with other players of a similar power level. The power levels of the players will be displayed on the game post.
+
+![lfg-power](https://user-images.githubusercontent.com/1903876/110248387-a4c7b100-7f25-11eb-83b2-d11aa9058ebb.png)
+
 ### Blocked Users
+
+If for whatever reason you do not want to be put into a game with another player, you can [`!block`](block-command) them. When you do this SpellBot will not allow you to be put into a game that they are in. Nor will it let them join a game that you are in.
 
 ### Game Expiration
 
+Each server can configure the inactivity expiration time for a pending game. By default it is set to 30 minutes. If no activity has happened on a game for that long (no users have joined or left the game), then SpellBot will eventually delete the game automatically.
+
+![game-expired](https://user-images.githubusercontent.com/1903876/110248576-b6f61f00-7f26-11eb-9873-b7a9fb7e971e.png)
+
 ### Queue Time
 
+SpellBot can calculate, on average, how long you may have to wait for a game to start. This is specific to the server and the channel you are in. It is also only calculated using recent data to ensure that queue times are as relevant as possible. This means that if there is not enough recent data to calculate an average, none will be shown.
+
+![queue-time](https://user-images.githubusercontent.com/1903876/110248551-9fb73180-7f26-11eb-9c35-5e9bafbdbacf.png)
 
