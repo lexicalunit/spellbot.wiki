@@ -10,11 +10,15 @@ There are many options you can use with this command to tailor your experience.
 
 ### Joining With Friends
 
-You can easily join a POD with your friends by including them in the command. Just @mention your friends with the `!lfg` command.
+You can easily join a game with your friends by including them in the command. Just @mention your friends with the `!lfg` command. You can include multiple friends in one command.
 
 <img width="646" alt="lfg-mention" src="https://user-images.githubusercontent.com/1903876/110232919-b719fe80-7ed5-11eb-8c87-718b51f17a9a.png">
 
 ### Game Size
+
+The default game size is four. Think of game size as the number of chairs at the table. Once all the chairs have been filled with players, SpellBot will start your game. No more players will be able to join your game once all the available chairs have been taken. Use `size:2` to create a two-player game, for example. Currently SpellBot supports four, three, and two player game sizes.
+
+<img width="621" alt="lfg-size" src="https://user-images.githubusercontent.com/1903876/110233087-85edfe00-7ed6-11eb-9846-34b5e2e46f0c.png">
 
 ### Tags
 
