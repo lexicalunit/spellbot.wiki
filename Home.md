@@ -2,14 +2,14 @@
 
 ## ✋ Commands for Players
 
-- `!lfg`: Find or start up a game of Magic: The Gathering!
-- `!leave`: Leave any games that you've signed up for.
-- `!power`: Set your current power level.
-- `!report`: Report the results of the game you just played.
-- `!team`: Join one of the teams available on your server.
-- `!points`: Find out how many points you currently have.
-- `!block`: Block other users from joining your games.
-- `!unblock`: Unblock previously blocked users.
+- [`!lfg`: Find or start up a game of Magic: The Gathering!](lfg)
+- [`!leave`: Leave any games that you've signed up for.](leave)
+- [`!power`: Set your current power level.](power)
+- [`!report`: Report the results of the game you just played.](report)
+- [`!team`: Join one of the teams available on your server.](team)
+- [`!points`: Find out how many points you currently have.](points)
+- [`!block`: Block other users from joining your games.](block)
+- [`!unblock`: Unblock previously blocked users.](unblock(
 
 ## 🎟️ Commands for Event Runners
 
