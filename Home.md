@@ -1,8 +1,8 @@
 # SpellBot Commands
 
 - [✋ Commands for Players](players)
-- [🎟️ Commands for Event Runners](event-runners)
-- [👑 Commands for Admins](admins)
+- [🎟️ Commands for Event Runners](commands-for-event-runners)
+- [👑 Commands for Admins](commands-for-players)
 
 # Troubleshooting
 
