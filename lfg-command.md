@@ -4,6 +4,8 @@ This is the main command for SpellBot. When run it will either create a new pend
 
 <img width="586" alt="lfg" src="https://user-images.githubusercontent.com/1903876/110232714-42929000-7ed4-11eb-8792-cc56b6db7bc9.png">
 
+Anyone who sees this pending game post will be able to join your game by reacting with a 🖐️ emoji. Or they can just run `!lfg` themselves and have SpellBot automatically put them into an available game.
+
 ## Options
 
 There are many options you can use with this command to tailor your experience.
