@@ -4,6 +4,8 @@ You can easily **[invite SpellBot to your server](https://discordapp.com/api/oau
 
 # SpellBot Commands
 
+Once you've invited the bot to your server, admins, event runners, and player will interface with the bot by running commands.
+
 - [✋ Commands for Players](commands-for-players)
 - [🎟️ Commands for Event Runners](commands-for-event-runners)
 - [👑 Commands for Admins](commands-for-admins)
