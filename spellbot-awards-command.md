@@ -24,7 +24,7 @@ Let's create awards for 10, 20, and 30 repeating. So a user will get one role wh
 - The second column is the role name on your server. **Make sure that the `@SpellBot` role is HIGHER in your server's list of roles than any role you want it to assign to people.** Bots can only assign roles that are lower on the list of roles than its own role.
 - And the third column is the content of the message that you want SpellBot to DM to users when they achieve the award.
 
-> **Note:** If you need to have `,` in your DM message, make sure to double quote the whole thing. Otherwise SpellBot won't be able to properly parse the CSV file.
+> **Note:** If you need to have `,` in your DM message, make sure to double quote (`"`) the whole thing. Otherwise SpellBot won't be able to properly parse the CSV file. Unquoted commas indicate columns in CSV files. So just be careful.
 
 ## Demo
 
