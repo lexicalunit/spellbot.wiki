@@ -28,4 +28,4 @@ Let's create awards for 10, 20, and 30 repeating. So a user will get one role wh
 
 This demo uses the CSV configuration from the example, above.
 
-Screen recording: https://user-images.githubusercontent.com/1903876/120115249-afb26c00-c137-11eb-9527-a125defc34e8.mov
+![spellbot-awards-command-demo](https://user-images.githubusercontent.com/1903876/120115688-bb069700-c139-11eb-9535-af42c7480caf.gif)
