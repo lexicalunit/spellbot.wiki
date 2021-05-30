@@ -28,6 +28,4 @@ Let's create awards for 10, 20, and 30 repeating. So a user will get one role wh
 
 This demo uses the CSV configuration from the example, above.
 
-<video src="https://user-images.githubusercontent.com/1903876/120115249-afb26c00-c137-11eb-9527-a125defc34e8.mov" data-canonical-src="https://user-images.githubusercontent.com/1903876/120115249-afb26c00-c137-11eb-9527-a125defc34e8.mov" controls="controls" muted="muted" class="d-block rounded-bottom-2 width-fit" style="max-height:640px;">
-</video>
-
+Screen recording: https://user-images.githubusercontent.com/1903876/120115249-afb26c00-c137-11eb-9527-a125defc34e8.mov
