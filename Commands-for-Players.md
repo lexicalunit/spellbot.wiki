@@ -6,5 +6,6 @@ Just looking to play some games of Magic? These commands are for you!
 - [`!report`: Report the results of the game you just played.](report-command)
 - [`!team`: Join one of the teams available on your server.](team-command)
 - [`!points`: Find out how many points you currently have.](points-command)
+- [`!plays`: Find out how many games you've played.](plays-command)
 - [`!block`: Block other users from joining your games.](block-command)
 - [`!unblock`: Unblock previously blocked users.](unblock-command)
