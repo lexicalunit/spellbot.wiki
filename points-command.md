@@ -1,1 +1,0 @@
-# `!points` - Show My Points
