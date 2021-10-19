@@ -1,1 +1,0 @@
-# `!spellbot` - Administration and Server Configuration
