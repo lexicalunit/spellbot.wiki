@@ -1,1 +1,0 @@
-# `!spellbot links` - Configure SpellTable Links Privacy
