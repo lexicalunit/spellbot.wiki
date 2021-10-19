@@ -1,1 +1,0 @@
-# `!block` - Block a User
