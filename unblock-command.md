@@ -1,1 +1,0 @@
-# `!unblock` - Unblock a User
